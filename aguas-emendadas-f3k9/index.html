@@ -101,6 +101,24 @@ footer a{color:var(--aqua)}
 <article class="card"><h3>Lazer completo</h3><p>Campo de futebol, quadra de vôlei, salão de jogos e playground.</p></article>
 </div></div></section>
 
+<section id="consultar"><div class="wrap">
+<div class="consult">
+<div><div class="kicker">Reserva direta</div>
+<h2 style="font-size:clamp(30px,4.4vw,48px);margin:12px 0">Consulte suas datas</h2>
+<p>Preencha e a mensagem chega pronta no WhatsApp do hotel fazenda. Sem cadastro, sem intermediário e sem compromisso.</p></div>
+<form id="consulta">
+<div class="row">
+<label>Quero<select id="tipo"><option value="hospedagem">Hospedagem</option><option value="day use">Day use</option></select></label>
+<label>Pessoas<input type="number" id="pessoas" min="1" max="30" value="2"></label>
+</div>
+<div class="row">
+<label>Data de entrada<input type="date" id="entrada" required></label>
+<label>Data de saída<input type="date" id="saida"></label>
+</div>
+<label>Seu nome (opcional)<input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+<button class="btn gold" type="submit" style="width:100%">Enviar consulta no WhatsApp</button>
+<p id="erro" style="color:#ffb3a3;font-size:13px" role="alert"></p>
+</form></div></div></section>
 <section id="ficar" style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><div class="kicker">Dois jeitos de aproveitar</div>
 <h2>Dormir na fazenda ou passar o dia</h2></div>
@@ -153,24 +171,6 @@ footer a{color:var(--aqua)}
 <article class="card"><h3>Site oficial</h3><p><a href="https://aguasemendadas.com.br/" target="_blank" rel="noopener" style="color:var(--water);font-weight:700">aguasemendadas.com.br</a></p></article>
 </div></div></section>
 
-<section id="consultar"><div class="wrap">
-<div class="consult">
-<div><div class="kicker">Reserva direta</div>
-<h2 style="font-size:clamp(30px,4.4vw,48px);margin:12px 0">Consulte suas datas</h2>
-<p>Preencha e a mensagem chega pronta no WhatsApp do hotel fazenda. Sem cadastro, sem intermediário e sem compromisso.</p></div>
-<form id="consulta">
-<div class="row">
-<label>Quero<select id="tipo"><option value="hospedagem">Hospedagem</option><option value="day use">Day use</option></select></label>
-<label>Pessoas<input type="number" id="pessoas" min="1" max="30" value="2"></label>
-</div>
-<div class="row">
-<label>Data de entrada<input type="date" id="entrada" required></label>
-<label>Data de saída<input type="date" id="saida"></label>
-</div>
-<label>Seu nome (opcional)<input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
-<button class="btn gold" type="submit" style="width:100%">Enviar consulta no WhatsApp</button>
-<p id="erro" style="color:#ffb3a3;font-size:13px" role="alert"></p>
-</form></div></div></section>
 
 <section id="perguntas" style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><div class="kicker">Perguntas frequentes</div><h2>Antes de reservar</h2></div>

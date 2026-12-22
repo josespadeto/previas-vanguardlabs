@@ -81,6 +81,24 @@ footer a{color:var(--lime)}
 </div></div>
 <div class="strip"><div class="wrap"><span>Piscina ao ar livre</span><span>Jardim</span><span>Estacionamento</span><span>Recepção 24h</span><span>Perto do Lago Paranoá</span></div></div>
 
+<section id="consultar"><div class="wrap">
+<div class="consult">
+<div><div class="kicker" style="color:var(--teal)">Reserva direta</div>
+<h2 style="font-size:clamp(30px,4.4vw,46px)">Consulte suas datas</h2>
+<p class="lead">Preencha e a mensagem chega pronta no WhatsApp da casa. Sem cadastro, sem intermediário e sem compromisso.</p></div>
+<form id="consulta">
+<div class="row">
+<label>Entrada<input type="date" id="entrada" required></label>
+<label>Saída<input type="date" id="saida" required></label>
+</div>
+<div class="row">
+<label>Hóspedes<input type="number" id="pessoas" min="1" max="10" value="2"></label>
+<label>Quarto<select id="quarto"><option>Qualquer um disponível</option><option>Vista jardim</option><option>Vista piscina</option><option>Superior com hidromassagem</option></select></label>
+</div>
+<label>Seu nome (opcional)<input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+<button class="btn" type="submit" style="width:100%">Enviar consulta no WhatsApp</button>
+<p id="erro" style="color:#a33;font-size:13px" role="alert"></p>
+</form></div></div></section>
 <section id="casa"><div class="wrap">
 <div class="kicker">A casa</div>
 <h2>Descanso de verdade, sem sair de Brasília</h2>
@@ -123,31 +141,13 @@ footer a{color:var(--lime)}
 <section id="onde" class="light"><div class="wrap">
 <div class="kicker">Onde fica</div>
 <h2>Jardim Botânico, colado no lago</h2>
-<p class="lead">Condomínio Estância Quintas da Alvorada, Quadra 1 Conjunto 15 Casa 1, Jardim Botânico, Brasília-DF, CEP 71680-389.</p>
+<p class="lead"><a href="https://www.google.com/maps/search/?api=1&query=Condom%C3%ADnio%20Est%C3%A2ncia%20Quintas%20da%20Alvorada%2C%20Quadra%201%20Conjunto%2015%20Casa%201%2C%20Jardim%20Bot%C3%A2nico%2C%20Bras%C3%ADlia-DF%2C%20CEP%2071680-389" target="_blank" rel="noopener">Condomínio Estância Quintas da Alvorada, Quadra 1 Conjunto 15 Casa 1, Jardim Botânico, Brasília-DF, CEP 71680-389</a>.</p>
 <div class="grid">
 <article class="card"><div class="num">4,7 km</div><h3>Palácio da Alvorada</h3><p>A poucos minutos da residência oficial, na mesma margem do lago.</p></article>
 <article class="card"><div class="num">8 km</div><h3>Praça dos Três Poderes</h3><p>Centro político e Esplanada em um pulo, sem dormir no meio do movimento.</p></article>
 <article class="card"><div class="num">14 km</div><h3>Aeroporto</h3><p>Chegada e saída diretas, sem atravessar a cidade inteira.</p></article>
 </div></div></section>
 
-<section id="consultar"><div class="wrap">
-<div class="consult">
-<div><div class="kicker" style="color:var(--teal)">Reserva direta</div>
-<h2 style="font-size:clamp(30px,4.4vw,46px)">Consulte suas datas</h2>
-<p class="lead">Preencha e a mensagem chega pronta no WhatsApp da casa. Sem cadastro, sem intermediário e sem compromisso.</p></div>
-<form id="consulta">
-<div class="row">
-<label>Entrada<input type="date" id="entrada" required></label>
-<label>Saída<input type="date" id="saida" required></label>
-</div>
-<div class="row">
-<label>Hóspedes<input type="number" id="pessoas" min="1" max="10" value="2"></label>
-<label>Quarto<select id="quarto"><option>Qualquer um disponível</option><option>Vista jardim</option><option>Vista piscina</option><option>Superior com hidromassagem</option></select></label>
-</div>
-<label>Seu nome (opcional)<input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
-<button class="btn" type="submit" style="width:100%">Enviar consulta no WhatsApp</button>
-<p id="erro" style="color:#a33;font-size:13px" role="alert"></p>
-</form></div></div></section>
 
 <section id="perguntas" style="padding-top:10px"><div class="wrap">
 <div class="kicker">Perguntas frequentes</div>
@@ -159,7 +159,7 @@ footer a{color:var(--lime)}
 </div></section>
 </main>
 <footer><div class="wrap">
-Brasília Pousada Hostel · Condomínio Estância Quintas da Alvorada, Quadra 1 Conjunto 15 Casa 1, Jardim Botânico, Brasília-DF, CEP 71680-389<br>
+Brasília Pousada Hostel · <a href="https://www.google.com/maps/search/?api=1&query=Condom%C3%ADnio%20Est%C3%A2ncia%20Quintas%20da%20Alvorada%2C%20Quadra%201%20Conjunto%2015%20Casa%201%2C%20Jardim%20Bot%C3%A2nico%2C%20Bras%C3%ADlia-DF%2C%20CEP%2071680-389" target="_blank" rel="noopener">Condomínio Estância Quintas da Alvorada, Quadra 1 Conjunto 15 Casa 1, Jardim Botânico, Brasília-DF, CEP 71680-389</a><br>
 WhatsApp <a href="https://wa.me/5561996357070" target="_blank" rel="noopener">(61) 99635-7070</a><br>
 Ilustrações de conceito; fotos reais da pousada entram na versão final.
 </div></footer>
